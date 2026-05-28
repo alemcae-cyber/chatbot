@@ -4,13 +4,13 @@ import ExamesSection from "./components/ExamesSection";
 import Medicos from "./components/MedicosSection";
 import QuemSomos from "./components/QuemSomos";
 import Convenios from "./components/Convenios";
+import Chatbot from "./components/Chatbot"; 
+import FooterComponent from "./components/FooterComponent";// ← linha nova
 
 function App() {
   return (
     <div>
-
       <Navbar />
-      {/* Coloquei section para linkar com a navbar */}
       <section id="sobre">
         <QuemSomos />
       </section>
@@ -27,9 +27,12 @@ function App() {
         <Convenios />
       </section>
       <section id="contatos">
-        {/* < Coloca o componente dos "contatos" aqui /> */}
+        <FooterComponent /> {/* ← componente do rodapé */}
       </section>
+
+      <Chatbot /> 
     </div>
   );
 }
+
 export default App;
